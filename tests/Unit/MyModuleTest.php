@@ -58,7 +58,7 @@ final class MyModuleTest extends TestCase
         new MyModule()->register($registrar);
 
         self::assertDirectoryExists($root . '/templates');
-        self::assertFileExists($root . '/translations/' . MyModule::NAMESPACE . '.en-GB.xlf', 'SightPress starts in British English');
+        self::assertFileExists($root . '/translations/' . MyModule::NAMESPACE . '.en.xlf', 'SightPress starts in English');
     }
 
     public function testItsMigrationsAreInTheirOwnNamespaceAndFolder(): void

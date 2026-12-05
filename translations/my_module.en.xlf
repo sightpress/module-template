@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    The module's texts in English, the language SightPress starts in: every text people see, one unit each. This is
+    the source. Each language you translate into gets a file like this one with every text (my_module.pt.xlf), and
+    each region people can choose gets a file with only the texts that differ there, maybe none (my_module.pt-PT.xlf,
+    my_module.pt-BR.xlf). See translations/README.md. Templates use them with t('…', {}, 'my_module').
+-->
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-GB" trgLang="en">
+  <file id="my_module">
+    <unit id="name"><segment state="final"><source>My module</source><target>My module</target></segment></unit>
+  </file>
+</xliff>

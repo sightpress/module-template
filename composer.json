@@ -19,7 +19,7 @@
   },
   "require": {
     "php": ">=8.5",
-    "sightpress/module-interface": "^0.5"
+    "sightpress/module-interface": "^0.6"
   },
   "require-dev": {
     "friendsofphp/php-cs-fixer": "^3",
@@ -29,7 +29,7 @@
     "phpstan/phpstan-strict-rules": "^2",
     "phpunit/phpunit": "^13",
     "rector/rector": "^2",
-    "sightpress/core": "0.4.x-dev || ^0.5@dev"
+    "sightpress/core": "^0.5@dev || ^0.6@dev"
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
@@ -75,10 +75,12 @@
     "test:unit": "phpunit --testsuite unit",
     "test:integration": "phpunit --testsuite integration",
     "test:coverage": "@php tools/coverage-check.php",
+    "translations": "@php vendor/bin/sightpress-translations translations:check",
     "check": [
       "@composer validate --strict --no-check-lock",
       "@cs-check",
       "@phpstan",
+      "@translations",
       "@test:coverage",
       "@test:integration"
     ],
@@ -95,6 +97,7 @@
     "test": "Run the unit and integration test suites.",
     "test:unit": "Run the unit test suite.",
     "test:integration": "Run the integration test suite: the module installed in SightPress.",
+    "translations": "Check the translations: every language file is complete, region files hold only what differs.",
     "test:coverage": "Run the unit suite with coverage; fail below 100% lines or methods or on any coverage ignore annotation.",
     "check": "Run every check that must pass before a commit.",
     "fix": "Apply Rector refactorings, then fix the code style."

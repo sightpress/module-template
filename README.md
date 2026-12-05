@@ -40,7 +40,7 @@ on for a site.
 4. **What people read:** under `extra.sightpress.features.<id>`, write the `name`, `description` and `when-off` the
    Features screen shows to site admins, in plain words.
 5. **Templates and texts:** set `NAMESPACE` (lower-case letters, digits and `_`, for example `acme_events`) and rename
-   `translations/my_module.en-GB.xlf` to match. Templates are then `@acme_events/…`, and texts use
+   the files in `translations/` to match (`my_module.en.xlf`, `my_module.en-GB.xlf`; see `translations/README.md`). Templates are then `@acme_events/…`, and texts use
    `t('…', {}, 'acme_events')`.
 6. Run `composer check` again.
 
@@ -52,7 +52,7 @@ and more. **Never depend on `sightpress/core` in `require`**; it is a dev depend
 If you need something the contract doesn't have, open an issue on
 [module-interface](https://github.com/sightpress/module-interface/issues).
 
-`composer.json` requires the contract at its latest minor version (`^0.5`). SightPress lists a module that needs
+`composer.json` requires the contract at its latest minor version (`^0.6`). SightPress lists a module that needs
 another version as unavailable, with the reason, and every site keeps working.
 
 ## Install it in a project
