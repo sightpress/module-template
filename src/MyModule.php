@@ -21,7 +21,7 @@ final class MyModule implements ModuleInterface
     public const string ID = 'acme.my_module';
 
     /** The module's version (release-please keeps it up to date). */
-    public const string VERSION = '0.1.0'; // x-release-please-version
+    public const string VERSION = '0.2.0'; // x-release-please-version
 
     /** Where its templates and translations are found: `@my_module/…` and the `my_module` text domain. */
     public const string NAMESPACE = 'my_module';
