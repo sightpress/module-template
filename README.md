@@ -52,7 +52,7 @@ and more. **Never depend on `sightpress/core` in `require`**; it is a dev depend
 If you need something the contract doesn't have, open an issue on
 [module-interface](https://github.com/sightpress/module-interface/issues).
 
-`composer.json` requires the contract at its latest minor version (`^0.6`). SightPress lists a module that needs
+`composer.json` requires the contract at its latest minor version (`^0.7`). SightPress lists a module that needs
 another version as unavailable, with the reason, and every site keeps working.
 
 ## Install it in a project
