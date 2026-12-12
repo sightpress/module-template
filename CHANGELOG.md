@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/sightpress/module-template/compare/0.2.0...0.3.0) (2026-12-12)
+
+
+### Miscellaneous
+
+* release 0.3.0 with module-interface 0.7 and core 0.7 ([0f8e4ce](https://github.com/sightpress/module-template/commit/0f8e4cee1dd0c4e8bcaf06be25aabeb7795ad20a))
+
 ## [0.2.0](https://github.com/sightpress/module-template/compare/0.1.0...0.2.0) (2026-12-05)
 
 
